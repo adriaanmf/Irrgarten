@@ -1,0 +1,24 @@
+# Salida de compilación y binarios de Java
+*.class
+build/
+dist/
+bin/
+
+# NetBeans - archivos privados del usuario
+nbproject/private/
+
+# Entornos y configuración de IDEs
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
